@@ -1,10 +1,10 @@
 {
  "file": "accessibility-statement.html",
  "width": 375,
- "focusable": 13,
- "reached": 13,
+ "focusable": 14,
+ "reached": 14,
  "cycledBackToBrowser": true,
- "tabPresses": 14,
+ "tabPresses": 15,
  "problems": [],
  "missed": []
 }

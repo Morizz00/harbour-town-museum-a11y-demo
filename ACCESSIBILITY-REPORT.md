@@ -52,8 +52,8 @@ Each page was tested at 1280 px and 375 px wide. “Reached” means how many of
 | collection/painted-tile.html | pass | pass | 0 / 0 | 100 | 16/16 · 16/16 | pass |
 | collection/rope-tools.html | pass | pass | 0 / 0 | 100 | 16/16 · 16/16 | pass |
 | volunteer.html | pass | pass | 0 / 0 | 100 | 21/21 · 21/21 | pass |
-| contact.html | pass | pass | 0 / 0 | 100 | 16/16 · 16/16 | pass |
-| accessibility-statement.html | pass | pass | 0 / 0 | 100 | 13/13 · 13/13 | pass |
+| contact.html | pass | pass | 0 / 0 | 100 | 17/17 · 17/17 | pass |
+| accessibility-statement.html | pass | pass | 0 / 0 | 100 | 14/14 · 14/14 | pass |
 | accessibility-report.html | pass | pass | 0 / 0 | 100 | 12/12 · 12/12 | pass |
 
 Raw tool output is kept in the `test-output/` folder of the repository.

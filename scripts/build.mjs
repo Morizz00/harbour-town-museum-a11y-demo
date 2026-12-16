@@ -245,7 +245,8 @@ ${select({ id:'days', label:'When could you help?', options:['Weekdays','Weekend
 ${textarea({ id:'about', label:'Anything you would like us to know', optional:true, hint:'This could include access needs or the best way to contact you.', rows:4 })}`, 'Sign up')}`);
 
 P('contact.html', 'Contact', 'Contact us', `
-<p>Museum address (invented): 14 Quay Lane, Harbour Town, HT1 2AB. Email and phone details on this page are examples only: <span class="nowrap">hello@example.org</span>, <span class="nowrap">01632 960000</span>.</p>
+<p>Museum address (invented): 14 Quay Lane, Harbour Town, HT1 2AB. The museum is made up, so there is nobody at that address.</p>
+<p>To reach the team that built this demonstration site, email <a href="mailto:hello@cloveci.com">hello@cloveci.com</a>. The form below is part of the demonstration and does not send anything.</p>
 ${formWrap('contact', 'Send us a message', `
 ${nameEmail}
 ${textarea({ id:'message', label:'Your message', rows:6 })}`, 'Send message')}`);

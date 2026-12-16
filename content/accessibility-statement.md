@@ -43,7 +43,7 @@ The full list, and the results of what we did run, are in the [accessibility tes
 
 ## Tell us about a problem
 
-This site is a demonstration, so no one monitors the contact form. If you are reading this as part of a tender or review and find a barrier, please tell the people who sent you the link.
+The forms on this site are demonstrations and do not send anything. If you find a barrier, or need this information in another format, email [hello@cloveci.com](mailto:hello@cloveci.com).
 
 ## Date
 
