@@ -1,0 +1,10 @@
+{
+ "file": "accessibility-report.html",
+ "width": 375,
+ "focusable": 12,
+ "reached": 12,
+ "cycledBackToBrowser": true,
+ "tabPresses": 13,
+ "problems": [],
+ "missed": []
+}

@@ -1,0 +1,44 @@
+Pair ratio  need  result  pair / use
+ 17.12   4.5   PASS  --ink #1a1a1a on --bg #fffdf8 — Body text on page
+ 14.76   4.5   PASS  --ink #1a1a1a on --panel #f1ece0 — Text on cards and form panels
+  17.4   4.5   PASS  --ink #1a1a1a on --btn-2-bg #ffffff — Text typed into inputs
+  8.72   4.5   PASS  --muted #4a4a4a on --bg #fffdf8 — Hints and captions on page
+  7.52   4.5   PASS  --muted #4a4a4a on --panel #f1ece0 — Hints, captions and “(optional)” on panels
+  8.64   4.5   PASS  --link #0b4a8f on --bg #fffdf8 — Links on page
+  7.45   4.5   PASS  --link #0b4a8f on --panel #f1ece0 — Links on cards
+  9.74   4.5   PASS  --link-visited #5b2a86 on --bg #fffdf8 — Visited links on page
+   8.4   4.5   PASS  --link-visited #5b2a86 on --panel #f1ece0 — Visited links on cards
+ 11.76   4.5   PASS  --on-navy #ffffff on --navy #123a5c — Header, footer, skip link and primary button text
+ 11.76   4.5   PASS  --navy #123a5c on --btn-2-bg #ffffff — Secondary button text
+  7.63   4.5   PASS  --error #a4161a on --bg #fffdf8 — Error text on page
+  6.58   4.5   PASS  --error #a4161a on --panel #f1ece0 — Error text inside forms
+  6.79   4.5   PASS  --error #a4161a on --error-bg #fdecec — Error summary text
+     7   4.5   PASS  --success #1b5e20 on --success-bg #e8f5e9 — Success message text
+  5.24     3   PASS  --border #6b6b6b on --bg #fffdf8 — Image and table borders on page (non-text UI)
+  4.52     3   PASS  --border #6b6b6b on --panel #f1ece0 — Input and select borders on panels (non-text UI)
+  5.33     3   PASS  --border #6b6b6b on --btn-2-bg #ffffff — Input border against the white input fill (non-text UI)
+  6.58     3   PASS  --error #a4161a on --panel #f1ece0 — Invalid field border on panels (non-text UI)
+  6.79     3   PASS  --error #a4161a on --error-bg #fdecec — Error summary border (non-text UI)
+     7     3   PASS  --success #1b5e20 on --success-bg #e8f5e9 — Success border (non-text UI)
+ 10.43     3   PASS  --focus #0033a0 on --bg #fffdf8 — Focus outline on page
+  8.99     3   PASS  --focus #0033a0 on --panel #f1ece0 — Focus outline on panels and cards
+  10.6     3   PASS  --focus #0033a0 on --btn-2-bg #ffffff — Focus outline against white
+  8.81     3   PASS  --focus-on-dark #ffdd57 on --navy #123a5c — Focus outline in header, footer and skip link
+ 11.57     3   PASS  --navy #123a5c on --bg #fffdf8 — Primary button edge against page (non-text UI)
+  9.98     3   PASS  --navy #123a5c on --panel #f1ece0 — Primary button edge against panel (non-text UI)
+
+Illustration colours (shape vs background):
+  5.87     3   PASS  ships-bell
+  5.15     3   PASS  net-float
+  7.29     3   PASS  harbour-photo
+   5.6     3   PASS  lantern
+ 10.32     3   PASS  fisher-jumper
+  8.55     3   PASS  tide-ledger
+  6.73     3   PASS  ferry-ticket
+  5.99     3   PASS  lifeboat-poster
+  5.94     3   PASS  brass-compass
+  7.88     3   PASS  millstone
+  8.02     3   PASS  painted-tile
+  8.15     3   PASS  rope-tools
+
+27 UI colour pairs + 12 illustrations checked. Failures: 0

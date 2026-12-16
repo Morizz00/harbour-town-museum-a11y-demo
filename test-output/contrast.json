@@ -1,0 +1,296 @@
+{
+ "rows": [
+  {
+   "foreground": "--ink #1a1a1a",
+   "background": "--bg #fffdf8",
+   "ratio": 17.12,
+   "required": 4.5,
+   "pass": true,
+   "use": "Body text on page"
+  },
+  {
+   "foreground": "--ink #1a1a1a",
+   "background": "--panel #f1ece0",
+   "ratio": 14.76,
+   "required": 4.5,
+   "pass": true,
+   "use": "Text on cards and form panels"
+  },
+  {
+   "foreground": "--ink #1a1a1a",
+   "background": "--btn-2-bg #ffffff",
+   "ratio": 17.4,
+   "required": 4.5,
+   "pass": true,
+   "use": "Text typed into inputs"
+  },
+  {
+   "foreground": "--muted #4a4a4a",
+   "background": "--bg #fffdf8",
+   "ratio": 8.72,
+   "required": 4.5,
+   "pass": true,
+   "use": "Hints and captions on page"
+  },
+  {
+   "foreground": "--muted #4a4a4a",
+   "background": "--panel #f1ece0",
+   "ratio": 7.52,
+   "required": 4.5,
+   "pass": true,
+   "use": "Hints, captions and “(optional)” on panels"
+  },
+  {
+   "foreground": "--link #0b4a8f",
+   "background": "--bg #fffdf8",
+   "ratio": 8.64,
+   "required": 4.5,
+   "pass": true,
+   "use": "Links on page"
+  },
+  {
+   "foreground": "--link #0b4a8f",
+   "background": "--panel #f1ece0",
+   "ratio": 7.45,
+   "required": 4.5,
+   "pass": true,
+   "use": "Links on cards"
+  },
+  {
+   "foreground": "--link-visited #5b2a86",
+   "background": "--bg #fffdf8",
+   "ratio": 9.74,
+   "required": 4.5,
+   "pass": true,
+   "use": "Visited links on page"
+  },
+  {
+   "foreground": "--link-visited #5b2a86",
+   "background": "--panel #f1ece0",
+   "ratio": 8.4,
+   "required": 4.5,
+   "pass": true,
+   "use": "Visited links on cards"
+  },
+  {
+   "foreground": "--on-navy #ffffff",
+   "background": "--navy #123a5c",
+   "ratio": 11.76,
+   "required": 4.5,
+   "pass": true,
+   "use": "Header, footer, skip link and primary button text"
+  },
+  {
+   "foreground": "--navy #123a5c",
+   "background": "--btn-2-bg #ffffff",
+   "ratio": 11.76,
+   "required": 4.5,
+   "pass": true,
+   "use": "Secondary button text"
+  },
+  {
+   "foreground": "--error #a4161a",
+   "background": "--bg #fffdf8",
+   "ratio": 7.63,
+   "required": 4.5,
+   "pass": true,
+   "use": "Error text on page"
+  },
+  {
+   "foreground": "--error #a4161a",
+   "background": "--panel #f1ece0",
+   "ratio": 6.58,
+   "required": 4.5,
+   "pass": true,
+   "use": "Error text inside forms"
+  },
+  {
+   "foreground": "--error #a4161a",
+   "background": "--error-bg #fdecec",
+   "ratio": 6.79,
+   "required": 4.5,
+   "pass": true,
+   "use": "Error summary text"
+  },
+  {
+   "foreground": "--success #1b5e20",
+   "background": "--success-bg #e8f5e9",
+   "ratio": 7,
+   "required": 4.5,
+   "pass": true,
+   "use": "Success message text"
+  },
+  {
+   "foreground": "--border #6b6b6b",
+   "background": "--bg #fffdf8",
+   "ratio": 5.24,
+   "required": 3,
+   "pass": true,
+   "use": "Image and table borders on page (non-text UI)"
+  },
+  {
+   "foreground": "--border #6b6b6b",
+   "background": "--panel #f1ece0",
+   "ratio": 4.52,
+   "required": 3,
+   "pass": true,
+   "use": "Input and select borders on panels (non-text UI)"
+  },
+  {
+   "foreground": "--border #6b6b6b",
+   "background": "--btn-2-bg #ffffff",
+   "ratio": 5.33,
+   "required": 3,
+   "pass": true,
+   "use": "Input border against the white input fill (non-text UI)"
+  },
+  {
+   "foreground": "--error #a4161a",
+   "background": "--panel #f1ece0",
+   "ratio": 6.58,
+   "required": 3,
+   "pass": true,
+   "use": "Invalid field border on panels (non-text UI)"
+  },
+  {
+   "foreground": "--error #a4161a",
+   "background": "--error-bg #fdecec",
+   "ratio": 6.79,
+   "required": 3,
+   "pass": true,
+   "use": "Error summary border (non-text UI)"
+  },
+  {
+   "foreground": "--success #1b5e20",
+   "background": "--success-bg #e8f5e9",
+   "ratio": 7,
+   "required": 3,
+   "pass": true,
+   "use": "Success border (non-text UI)"
+  },
+  {
+   "foreground": "--focus #0033a0",
+   "background": "--bg #fffdf8",
+   "ratio": 10.43,
+   "required": 3,
+   "pass": true,
+   "use": "Focus outline on page"
+  },
+  {
+   "foreground": "--focus #0033a0",
+   "background": "--panel #f1ece0",
+   "ratio": 8.99,
+   "required": 3,
+   "pass": true,
+   "use": "Focus outline on panels and cards"
+  },
+  {
+   "foreground": "--focus #0033a0",
+   "background": "--btn-2-bg #ffffff",
+   "ratio": 10.6,
+   "required": 3,
+   "pass": true,
+   "use": "Focus outline against white"
+  },
+  {
+   "foreground": "--focus-on-dark #ffdd57",
+   "background": "--navy #123a5c",
+   "ratio": 8.81,
+   "required": 3,
+   "pass": true,
+   "use": "Focus outline in header, footer and skip link"
+  },
+  {
+   "foreground": "--navy #123a5c",
+   "background": "--bg #fffdf8",
+   "ratio": 11.57,
+   "required": 3,
+   "pass": true,
+   "use": "Primary button edge against page (non-text UI)"
+  },
+  {
+   "foreground": "--navy #123a5c",
+   "background": "--panel #f1ece0",
+   "ratio": 9.98,
+   "required": 3,
+   "pass": true,
+   "use": "Primary button edge against panel (non-text UI)"
+  }
+ ],
+ "art": [
+  {
+   "item": "ships-bell",
+   "ratio": 5.87,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "net-float",
+   "ratio": 5.15,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "harbour-photo",
+   "ratio": 7.29,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "lantern",
+   "ratio": 5.6,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "fisher-jumper",
+   "ratio": 10.32,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "tide-ledger",
+   "ratio": 8.55,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "ferry-ticket",
+   "ratio": 6.73,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "lifeboat-poster",
+   "ratio": 5.99,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "brass-compass",
+   "ratio": 5.94,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "millstone",
+   "ratio": 7.88,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "painted-tile",
+   "ratio": 8.02,
+   "required": 3,
+   "pass": true
+  },
+  {
+   "item": "rope-tools",
+   "ratio": 8.15,
+   "required": 3,
+   "pass": true
+  }
+ ],
+ "stray": [],
+ "failures": 0
+}

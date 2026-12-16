@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility statement – Harbour Town Museum</title>
+<meta name="description" content="Accessibility statement at the fictional Harbour Town Museum, a demonstration site.">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Harbour Town Museum</a></p>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="visit.html">Visit</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="accessibility-statement.html" aria-current="page">Accessibility</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<h1>Accessibility statement</h1>
+<p>This is the accessibility statement for the Harbour Town Museum demonstration website. Harbour Town Museum is a made-up organisation. The site was built to show accessible web design and to be linked as an example of our work.</p>
+<h2>Our aim</h2>
+<p>We built this site to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. <strong>We aim to meet that standard. We do not claim that we have met it in full.</strong> A claim of conformance would need testing by people as well as tools, and that has not finished.</p>
+<h2>What has been checked, and by whom</h2>
+<p>All checking so far was done by us, with software. <strong>This is our own testing. It is not a third-party audit and no outside body has certified this site.</strong></p>
+<ul>
+<li>Automated checks with axe-core, pa11y and Lighthouse on every page.</li>
+<li>A scripted keyboard test with Playwright on every page, including the collection search, the filters and all three forms.</li>
+<li>Emulated zoom and reflow checks at 200% and at 320 CSS pixels wide, with screenshots.</li>
+<li>A script that checks every colour pair in our stylesheet against the WCAG contrast ratios.</li>
+</ul>
+<p>Automated tools find only some problems. Passing them does not mean the site is free of barriers.</p>
+<h2>What has not been checked by a person</h2>
+<p>These checks are still to do. We list them so you know where the gaps are:</p>
+<ul>
+<li>Testing with the NVDA screen reader on Windows.</li>
+<li>Testing with VoiceOver on iPhone.</li>
+<li>Testing by disabled people who use assistive technology every day.</li>
+</ul>
+<p>The full list, and the results of what we did run, are in the <a href="accessibility-report.html">accessibility testing report</a>.</p>
+<h2>What we built in</h2>
+<ul>
+<li>A skip link, one main heading per page, a logical heading order and landmark regions.</li>
+<li>Text and interface colours chosen for strong contrast, with a visible focus outline on every control.</li>
+<li>Everything works with a keyboard. Nothing needs dragging or a mouse. Buttons and links have a large target.</li>
+<li>The layout reflows at narrow widths and when text is enlarged. Animation is not used.</li>
+<li>Forms have visible labels and instructions. Errors are written in words next to the field and in a summary at the top. Name and email are remembered for your visit, so you do not need to type them twice.</li>
+<li>There is no sign-in and no puzzle or memory test.</li>
+</ul>
+<h2>Known limits</h2>
+<ul>
+<li>The booking, volunteer and contact forms are demonstrations. They do not send anything.</li>
+<li>The images are simple drawings made for this site. They stand in for objects that do not exist.</li>
+<li>The map on the Visit page is a sketch with a text version of the directions, because the address is invented.</li>
+<li>Without JavaScript the collection search and form checks do not run.</li>
+</ul>
+<h2>Tell us about a problem</h2>
+<p>This site is a demonstration, so no one monitors the contact form. If you are reading this as part of a tender or review and find a barrier, please tell the people who sent you the link.</p>
+<h2>Date</h2>
+<p>This statement was written on 16 December 2026.</p>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Harbour Town Museum is a made-up museum. It is a demonstration site for accessible web design. The people, objects, events and address on it are invented.</p>
+    <ul class="footer-links">
+      <li><a href="accessibility-statement.html">Accessibility statement</a></li>
+      <li><a href="accessibility-report.html">Accessibility testing report</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

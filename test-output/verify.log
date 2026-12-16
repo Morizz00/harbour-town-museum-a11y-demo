@@ -1,0 +1,397 @@
+
+> harbour-town-museum-a11y-demo@1.0.0 verify
+> npm run build && npm run test:contrast && npm run test:pw && npm run test:pa11y && npm run test:lighthouse && npm run report && npm run build
+
+
+> harbour-town-museum-a11y-demo@1.0.0 build
+> node scripts/build.mjs
+
+built 20 pages
+
+> harbour-town-museum-a11y-demo@1.0.0 test:contrast
+> node scripts/contrast.mjs
+
+Pair ratio  need  result  pair / use
+ 17.12   4.5   PASS  --ink #1a1a1a on --bg #fffdf8 — Body text on page
+ 14.76   4.5   PASS  --ink #1a1a1a on --panel #f1ece0 — Text on cards and form panels
+  17.4   4.5   PASS  --ink #1a1a1a on --btn-2-bg #ffffff — Text typed into inputs
+  8.72   4.5   PASS  --muted #4a4a4a on --bg #fffdf8 — Hints and captions on page
+  7.52   4.5   PASS  --muted #4a4a4a on --panel #f1ece0 — Hints, captions and “(optional)” on panels
+  8.64   4.5   PASS  --link #0b4a8f on --bg #fffdf8 — Links on page
+  7.45   4.5   PASS  --link #0b4a8f on --panel #f1ece0 — Links on cards
+  9.74   4.5   PASS  --link-visited #5b2a86 on --bg #fffdf8 — Visited links on page
+   8.4   4.5   PASS  --link-visited #5b2a86 on --panel #f1ece0 — Visited links on cards
+ 11.76   4.5   PASS  --on-navy #ffffff on --navy #123a5c — Header, footer, skip link and primary button text
+ 11.76   4.5   PASS  --navy #123a5c on --btn-2-bg #ffffff — Secondary button text
+  7.63   4.5   PASS  --error #a4161a on --bg #fffdf8 — Error text on page
+  6.58   4.5   PASS  --error #a4161a on --panel #f1ece0 — Error text inside forms
+  6.79   4.5   PASS  --error #a4161a on --error-bg #fdecec — Error summary text
+     7   4.5   PASS  --success #1b5e20 on --success-bg #e8f5e9 — Success message text
+  5.24     3   PASS  --border #6b6b6b on --bg #fffdf8 — Image and table borders on page (non-text UI)
+  4.52     3   PASS  --border #6b6b6b on --panel #f1ece0 — Input and select borders on panels (non-text UI)
+  5.33     3   PASS  --border #6b6b6b on --btn-2-bg #ffffff — Input border against the white input fill (non-text UI)
+  6.58     3   PASS  --error #a4161a on --panel #f1ece0 — Invalid field border on panels (non-text UI)
+  6.79     3   PASS  --error #a4161a on --error-bg #fdecec — Error summary border (non-text UI)
+     7     3   PASS  --success #1b5e20 on --success-bg #e8f5e9 — Success border (non-text UI)
+ 10.43     3   PASS  --focus #0033a0 on --bg #fffdf8 — Focus outline on page
+  8.99     3   PASS  --focus #0033a0 on --panel #f1ece0 — Focus outline on panels and cards
+  10.6     3   PASS  --focus #0033a0 on --btn-2-bg #ffffff — Focus outline against white
+  8.81     3   PASS  --focus-on-dark #ffdd57 on --navy #123a5c — Focus outline in header, footer and skip link
+ 11.57     3   PASS  --navy #123a5c on --bg #fffdf8 — Primary button edge against page (non-text UI)
+  9.98     3   PASS  --navy #123a5c on --panel #f1ece0 — Primary button edge against panel (non-text UI)
+
+Illustration colours (shape vs background):
+  5.87     3   PASS  ships-bell
+  5.15     3   PASS  net-float
+  7.29     3   PASS  harbour-photo
+   5.6     3   PASS  lantern
+ 10.32     3   PASS  fisher-jumper
+  8.55     3   PASS  tide-ledger
+  6.73     3   PASS  ferry-ticket
+  5.99     3   PASS  lifeboat-poster
+  5.94     3   PASS  brass-compass
+  7.88     3   PASS  millstone
+  8.02     3   PASS  painted-tile
+  8.15     3   PASS  rope-tools
+
+27 UI colour pairs + 12 illustrations checked. Failures: 0
+
+> harbour-town-museum-a11y-demo@1.0.0 test:pw
+> playwright test
+
+[WebServer] (node:338948) [DEP0066] DeprecationWarning: OutgoingMessage.prototype._headers is deprecated
+[WebServer] (Use `node --trace-deprecation ...` to show where the warning was created)
+
+Running 245 tests using 4 workers
+
+  ok   1 tests\structure.spec.cjs:5:3 › structure accessibility-report.html (1.9s)
+  ok   2 tests\keyboard.spec.cjs:16:3 › keyboard tab-through accessibility-report.html @1280 (2.0s)
+  ok   3 tests\zoom.spec.cjs:20:3 › reflow accessibility-report.html zoom200-equiv-640 (2.3s)
+  ok   5 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only accessibility-report.html (450ms)
+  ok   6 tests\keyboard.spec.cjs:16:3 › keyboard tab-through accessibility-report.html @375 (483ms)
+  ok   8 tests\structure.spec.cjs:5:3 › structure accessibility-statement.html (395ms)
+  ok   9 tests\keyboard.spec.cjs:16:3 › keyboard tab-through accessibility-statement.html @1280 (432ms)
+  ok   7 tests\zoom.spec.cjs:20:3 › reflow accessibility-report.html reflow-320 (826ms)
+  ok  10 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only accessibility-statement.html (409ms)
+  ok  11 tests\keyboard.spec.cjs:16:3 › keyboard tab-through accessibility-statement.html @375 (426ms)
+  ok   4 tests\axe.spec.cjs:8:3 › axe accessibility-report.html @1280 (3.2s)
+  ok  13 tests\structure.spec.cjs:5:3 › structure collection.html (960ms)
+  ok  14 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection.html @1280 (1.3s)
+  ok  12 tests\zoom.spec.cjs:20:3 › reflow accessibility-report.html text-only-200-at-1280 (1.6s)
+  ok  16 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection.html (770ms)
+  ok  19 tests\structure.spec.cjs:5:3 › structure collection/brass-compass.html (713ms)
+  ok  17 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection.html @375 (1.1s)
+  ok  15 tests\axe.spec.cjs:8:3 › axe accessibility-report.html @375 (2.6s)
+  ok  20 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/brass-compass.html (755ms)
+  ok  21 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/brass-compass.html @1280 (940ms)
+  ok  23 tests\structure.spec.cjs:5:3 › structure collection/ferry-ticket.html (659ms)
+  ok  24 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/brass-compass.html @375 (728ms)
+  ok  22 tests\axe.spec.cjs:8:3 › axe accessibility-statement.html @1280 (1.5s)
+  ok  25 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/ferry-ticket.html (524ms)
+  ok  18 tests\zoom.spec.cjs:20:3 › reflow accessibility-report.html text-only-200-at-320 (3.3s)
+  ok  26 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/ferry-ticket.html @1280 (623ms)
+  ok  28 tests\structure.spec.cjs:5:3 › structure collection/fisher-jumper.html (573ms)
+  ok  29 tests\zoom.spec.cjs:20:3 › reflow accessibility-report.html text-spacing-1.4.12-at-375 (381ms)
+  ok  31 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/fisher-jumper.html (502ms)
+  ok  30 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/ferry-ticket.html @375 (739ms)
+  ok  27 tests\axe.spec.cjs:8:3 › axe accessibility-statement.html @375 (1.5s)
+  ok  32 tests\zoom.spec.cjs:20:3 › reflow accessibility-report.html text-spacing-1.4.12-at-1280 (913ms)
+  ok  33 tests\structure.spec.cjs:5:3 › structure collection/harbour-photo.html (675ms)
+  ok  34 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/fisher-jumper.html @1280 (682ms)
+  ok  36 tests\zoom.spec.cjs:20:3 › reflow accessibility-statement.html zoom200-equiv-640 (438ms)
+  ok  37 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/harbour-photo.html (467ms)
+  ok  38 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/fisher-jumper.html @375 (508ms)
+  ok  39 tests\zoom.spec.cjs:20:3 › reflow accessibility-statement.html reflow-320 (370ms)
+  ok  40 tests\structure.spec.cjs:5:3 › structure collection/lantern.html (379ms)
+  ok  35 tests\axe.spec.cjs:8:3 › axe collection.html @1280 (1.3s)
+  ok  41 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/harbour-photo.html @1280 (391ms)
+  ok  43 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/lantern.html (432ms)
+  ok  42 tests\zoom.spec.cjs:20:3 › reflow accessibility-statement.html text-only-200-at-1280 (664ms)
+  ok  45 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/harbour-photo.html @375 (560ms)
+  ok  46 tests\structure.spec.cjs:5:3 › structure collection/lifeboat-poster.html (367ms)
+  ok  47 tests\zoom.spec.cjs:20:3 › reflow accessibility-statement.html text-only-200-at-320 (687ms)
+  ok  44 tests\axe.spec.cjs:8:3 › axe collection.html @375 (1.2s)
+  ok  48 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/lantern.html @1280 (562ms)
+  ok  49 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/lifeboat-poster.html (479ms)
+  ok  50 tests\zoom.spec.cjs:20:3 › reflow accessibility-statement.html text-spacing-1.4.12-at-375 (312ms)
+  ok  53 tests\structure.spec.cjs:5:3 › structure collection/millstone.html (364ms)
+  ok  52 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/lantern.html @375 (465ms)
+  ok  54 tests\zoom.spec.cjs:20:3 › reflow accessibility-statement.html text-spacing-1.4.12-at-1280 (255ms)
+  ok  55 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/millstone.html (361ms)
+  ok  56 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/lifeboat-poster.html @1280 (415ms)
+  ok  57 tests\zoom.spec.cjs:20:3 › reflow collection.html zoom200-equiv-640 (442ms)
+  ok  51 tests\axe.spec.cjs:8:3 › axe collection/brass-compass.html @1280 (1.2s)
+  ok  58 tests\structure.spec.cjs:5:3 › structure collection/net-float.html (462ms)
+  ok  60 tests\zoom.spec.cjs:20:3 › reflow collection.html reflow-320 (611ms)
+  ok  59 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/lifeboat-poster.html @375 (769ms)
+  ok  62 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/net-float.html (794ms)
+  ok  64 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/millstone.html @1280 (835ms)
+  ok  63 tests\zoom.spec.cjs:20:3 › reflow collection.html text-only-200-at-1280 (934ms)
+  ok  61 tests\axe.spec.cjs:8:3 › axe collection/brass-compass.html @375 (1.5s)
+  ok  65 tests\structure.spec.cjs:5:3 › structure collection/painted-tile.html (668ms)
+  ok  67 tests\zoom.spec.cjs:20:3 › reflow collection.html text-only-200-at-320 (770ms)
+  ok  69 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/painted-tile.html (678ms)
+  ok  66 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/millstone.html @375 (936ms)
+  ok  71 tests\structure.spec.cjs:5:3 › structure collection/rope-tools.html (434ms)
+  ok  70 tests\zoom.spec.cjs:20:3 › reflow collection.html text-spacing-1.4.12-at-375 (605ms)
+  ok  68 tests\axe.spec.cjs:8:3 › axe collection/ferry-ticket.html @1280 (1.3s)
+  ok  72 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/net-float.html @1280 (503ms)
+  ok  73 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/rope-tools.html (477ms)
+  ok  74 tests\zoom.spec.cjs:20:3 › reflow collection.html text-spacing-1.4.12-at-1280 (370ms)
+  ok  76 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/net-float.html @375 (413ms)
+  ok  78 tests\zoom.spec.cjs:20:3 › reflow collection/brass-compass.html zoom200-equiv-640 (297ms)
+  ok  77 tests\structure.spec.cjs:5:3 › structure collection/ships-bell.html (326ms)
+  ok  79 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/painted-tile.html @1280 (395ms)
+  ok  80 tests\zoom.spec.cjs:20:3 › reflow collection/brass-compass.html reflow-320 (225ms)
+  ok  81 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/ships-bell.html (346ms)
+  ok  75 tests\axe.spec.cjs:8:3 › axe collection/ferry-ticket.html @375 (1.1s)
+  ok  83 tests\zoom.spec.cjs:20:3 › reflow collection/brass-compass.html text-only-200-at-1280 (324ms)
+  ok  82 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/painted-tile.html @375 (376ms)
+  ok  84 tests\structure.spec.cjs:5:3 › structure collection/tide-ledger.html (388ms)
+  ok  86 tests\zoom.spec.cjs:20:3 › reflow collection/brass-compass.html text-only-200-at-320 (322ms)
+  ok  87 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/rope-tools.html @1280 (382ms)
+  ok  88 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only collection/tide-ledger.html (328ms)
+  ok  89 tests\zoom.spec.cjs:20:3 › reflow collection/brass-compass.html text-spacing-1.4.12-at-375 (253ms)
+  ok  92 tests\zoom.spec.cjs:20:3 › reflow collection/brass-compass.html text-spacing-1.4.12-at-1280 (263ms)
+  ok  90 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/rope-tools.html @375 (482ms)
+  ok  91 tests\structure.spec.cjs:5:3 › structure contact.html (364ms)
+  ok  85 tests\axe.spec.cjs:8:3 › axe collection/fisher-jumper.html @1280 (1.1s)
+  ok  93 tests\zoom.spec.cjs:20:3 › reflow collection/ferry-ticket.html zoom200-equiv-640 (319ms)
+  ok  95 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only contact.html (370ms)
+  ok  94 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/ships-bell.html @1280 (445ms)
+  ok  97 tests\zoom.spec.cjs:20:3 › reflow collection/ferry-ticket.html reflow-320 (255ms)
+  ok  98 tests\structure.spec.cjs:5:3 › structure events.html (319ms)
+  ok  99 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/ships-bell.html @375 (338ms)
+  ok 100 tests\zoom.spec.cjs:20:3 › reflow collection/ferry-ticket.html text-only-200-at-1280 (270ms)
+  ok 101 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only events.html (502ms)
+  ok 103 tests\zoom.spec.cjs:20:3 › reflow collection/ferry-ticket.html text-only-200-at-320 (459ms)
+  ok 102 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/tide-ledger.html @1280 (546ms)
+  ok  96 tests\axe.spec.cjs:8:3 › axe collection/fisher-jumper.html @375 (1.3s)
+  ok 105 tests\zoom.spec.cjs:20:3 › reflow collection/ferry-ticket.html text-spacing-1.4.12-at-375 (297ms)
+  ok 104 tests\structure.spec.cjs:5:3 › structure index.html (404ms)
+  ok 106 tests\keyboard.spec.cjs:16:3 › keyboard tab-through collection/tide-ledger.html @375 (435ms)
+  ok 108 tests\zoom.spec.cjs:20:3 › reflow collection/ferry-ticket.html text-spacing-1.4.12-at-1280 (332ms)
+  ok 109 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only index.html (362ms)
+  ok 110 tests\keyboard.spec.cjs:16:3 › keyboard tab-through contact.html @1280 (417ms)
+  ok 111 tests\zoom.spec.cjs:20:3 › reflow collection/fisher-jumper.html zoom200-equiv-640 (316ms)
+  ok 112 tests\structure.spec.cjs:5:3 › structure visit.html (462ms)
+  ok 114 tests\zoom.spec.cjs:20:3 › reflow collection/fisher-jumper.html reflow-320 (317ms)
+  ok 107 tests\axe.spec.cjs:8:3 › axe collection/harbour-photo.html @1280 (1.4s)
+  ok 113 tests\keyboard.spec.cjs:16:3 › keyboard tab-through contact.html @375 (599ms)
+  ok 115 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only visit.html (506ms)
+  ok 116 tests\zoom.spec.cjs:20:3 › reflow collection/fisher-jumper.html text-only-200-at-1280 (464ms)
+  ok 120 tests\zoom.spec.cjs:20:3 › reflow collection/fisher-jumper.html text-only-200-at-320 (445ms)
+  ok 118 tests\keyboard.spec.cjs:16:3 › keyboard tab-through events.html @1280 (728ms)
+  ok 119 tests\structure.spec.cjs:5:3 › structure volunteer.html (591ms)
+  ok 121 tests\zoom.spec.cjs:20:3 › reflow collection/fisher-jumper.html text-spacing-1.4.12-at-375 (337ms)
+  ok 122 tests\keyboard.spec.cjs:16:3 › keyboard tab-through events.html @375 (416ms)
+  ok 123 tests\structure.spec.cjs:24:3 › target size >=24px and no drag-only volunteer.html (451ms)
+  ok 124 tests\zoom.spec.cjs:20:3 › reflow collection/fisher-jumper.html text-spacing-1.4.12-at-1280 (352ms)
+  ok 117 tests\axe.spec.cjs:8:3 › axe collection/harbour-photo.html @375 (1.5s)
+  ok 125 tests\keyboard.spec.cjs:16:3 › keyboard tab-through index.html @1280 (414ms)
+  ok 126 tests\zoom.spec.cjs:20:3 › reflow collection/harbour-photo.html zoom200-equiv-640 (255ms)
+  ok 129 tests\zoom.spec.cjs:20:3 › reflow collection/harbour-photo.html reflow-320 (231ms)
+  ok 128 tests\keyboard.spec.cjs:16:3 › keyboard tab-through index.html @375 (343ms)
+  ok 130 tests\zoom.spec.cjs:20:3 › reflow collection/harbour-photo.html text-only-200-at-1280 (222ms)
+  ok 131 tests\keyboard.spec.cjs:16:3 › keyboard tab-through visit.html @1280 (238ms)
+  ok 132 tests\zoom.spec.cjs:20:3 › reflow collection/harbour-photo.html text-only-200-at-320 (203ms)
+  ok 127 tests\axe.spec.cjs:8:3 › axe collection/lantern.html @1280 (843ms)
+  ok 133 tests\keyboard.spec.cjs:16:3 › keyboard tab-through visit.html @375 (221ms)
+  ok 134 tests\zoom.spec.cjs:20:3 › reflow collection/harbour-photo.html text-spacing-1.4.12-at-375 (207ms)
+  ok 136 tests\keyboard.spec.cjs:16:3 › keyboard tab-through volunteer.html @1280 (320ms)
+  ok 137 tests\zoom.spec.cjs:20:3 › reflow collection/harbour-photo.html text-spacing-1.4.12-at-1280 (207ms)
+  ok 139 tests\zoom.spec.cjs:20:3 › reflow collection/lantern.html zoom200-equiv-640 (226ms)
+  ok 140 tests\zoom.spec.cjs:20:3 › reflow collection/lantern.html reflow-320 (257ms)
+  ok 135 tests\axe.spec.cjs:8:3 › axe collection/lantern.html @375 (905ms)
+  ok 141 tests\zoom.spec.cjs:20:3 › reflow collection/lantern.html text-only-200-at-1280 (249ms)
+  ok 143 tests\zoom.spec.cjs:20:3 › reflow collection/lantern.html text-only-200-at-320 (195ms)
+  ok 144 tests\zoom.spec.cjs:20:3 › reflow collection/lantern.html text-spacing-1.4.12-at-375 (203ms)
+  ok 138 tests\keyboard.spec.cjs:16:3 › keyboard tab-through volunteer.html @375 (1.2s)
+  ok 142 tests\axe.spec.cjs:8:3 › axe collection/lifeboat-poster.html @1280 (849ms)
+  ok 145 tests\zoom.spec.cjs:20:3 › reflow collection/lantern.html text-spacing-1.4.12-at-1280 (281ms)
+  ok 148 tests\zoom.spec.cjs:20:3 › reflow collection/lifeboat-poster.html zoom200-equiv-640 (220ms)
+  ok 149 tests\zoom.spec.cjs:20:3 › reflow collection/lifeboat-poster.html reflow-320 (194ms)
+  ok 150 tests\zoom.spec.cjs:20:3 › reflow collection/lifeboat-poster.html text-only-200-at-1280 (191ms)
+  ok 147 tests\axe.spec.cjs:8:3 › axe collection/lifeboat-poster.html @375 (835ms)
+  ok 151 tests\zoom.spec.cjs:20:3 › reflow collection/lifeboat-poster.html text-only-200-at-320 (193ms)
+  ok 153 tests\zoom.spec.cjs:20:3 › reflow collection/lifeboat-poster.html text-spacing-1.4.12-at-375 (182ms)
+  ok 154 tests\zoom.spec.cjs:20:3 › reflow collection/lifeboat-poster.html text-spacing-1.4.12-at-1280 (191ms)
+  ok 155 tests\zoom.spec.cjs:20:3 › reflow collection/millstone.html zoom200-equiv-640 (154ms)
+  ok 152 tests\axe.spec.cjs:8:3 › axe collection/millstone.html @1280 (719ms)
+  ok 156 tests\zoom.spec.cjs:20:3 › reflow collection/millstone.html reflow-320 (171ms)
+  ok 158 tests\zoom.spec.cjs:20:3 › reflow collection/millstone.html text-only-200-at-1280 (228ms)
+  ok 159 tests\zoom.spec.cjs:20:3 › reflow collection/millstone.html text-only-200-at-320 (196ms)
+  ok 146 tests\keyboard.spec.cjs:61:1 › collection search and filters work with the keyboard only (2.4s)
+  ok 160 tests\zoom.spec.cjs:20:3 › reflow collection/millstone.html text-spacing-1.4.12-at-375 (215ms)
+  ok 157 tests\axe.spec.cjs:8:3 › axe collection/millstone.html @375 (776ms)
+  ok 162 tests\zoom.spec.cjs:20:3 › reflow collection/millstone.html text-spacing-1.4.12-at-1280 (215ms)
+  ok 164 tests\zoom.spec.cjs:20:3 › reflow collection/net-float.html zoom200-equiv-640 (185ms)
+  ok 161 tests\keyboard.spec.cjs:97:3 › form enquiry: errors, summary, keyboard fill and success (559ms)
+  ok 165 tests\zoom.spec.cjs:20:3 › reflow collection/net-float.html reflow-320 (196ms)
+  ok 167 tests\zoom.spec.cjs:20:3 › reflow collection/net-float.html text-only-200-at-1280 (259ms)
+  ok 163 tests\axe.spec.cjs:8:3 › axe collection/net-float.html @1280 (850ms)
+  ok 168 tests\zoom.spec.cjs:20:3 › reflow collection/net-float.html text-only-200-at-320 (221ms)
+  ok 166 tests\keyboard.spec.cjs:97:3 › form volunteer: errors, summary, keyboard fill and success (621ms)
+  ok 170 tests\zoom.spec.cjs:20:3 › reflow collection/net-float.html text-spacing-1.4.12-at-375 (202ms)
+  ok 172 tests\zoom.spec.cjs:20:3 › reflow collection/net-float.html text-spacing-1.4.12-at-1280 (199ms)
+  ok 173 tests\zoom.spec.cjs:20:3 › reflow collection/painted-tile.html zoom200-equiv-640 (183ms)
+  ok 171 tests\keyboard.spec.cjs:97:3 › form contact: errors, summary, keyboard fill and success (510ms)
+  ok 169 tests\axe.spec.cjs:8:3 › axe collection/net-float.html @375 (830ms)
+  ok 174 tests\zoom.spec.cjs:20:3 › reflow collection/painted-tile.html reflow-320 (233ms)
+  ok 175 tests\keyboard.spec.cjs:121:1 › 3.3.7 name and email are not asked for again in the same visit (462ms)
+  ok 177 tests\zoom.spec.cjs:20:3 › reflow collection/painted-tile.html text-only-200-at-1280 (276ms)
+  ok 178 tests\zoom.spec.cjs:20:3 › reflow collection/painted-tile.html text-only-200-at-320 (200ms)
+  ok 179 tests\zoom.spec.cjs:20:3 › reflow collection/painted-tile.html text-spacing-1.4.12-at-375 (171ms)
+  ok 176 tests\axe.spec.cjs:8:3 › axe collection/painted-tile.html @1280 (817ms)
+  ok 180 tests\zoom.spec.cjs:20:3 › reflow collection/painted-tile.html text-spacing-1.4.12-at-1280 (178ms)
+  ok 182 tests\zoom.spec.cjs:20:3 › reflow collection/rope-tools.html zoom200-equiv-640 (153ms)
+  ok 183 tests\zoom.spec.cjs:20:3 › reflow collection/rope-tools.html reflow-320 (158ms)
+  ok 181 tests\axe.spec.cjs:8:3 › axe collection/painted-tile.html @375 (675ms)
+  ok 184 tests\zoom.spec.cjs:20:3 › reflow collection/rope-tools.html text-only-200-at-1280 (195ms)
+  ok 186 tests\zoom.spec.cjs:20:3 › reflow collection/rope-tools.html text-only-200-at-320 (176ms)
+  ok 187 tests\zoom.spec.cjs:20:3 › reflow collection/rope-tools.html text-spacing-1.4.12-at-375 (169ms)
+  ok 188 tests\zoom.spec.cjs:20:3 › reflow collection/rope-tools.html text-spacing-1.4.12-at-1280 (166ms)
+  ok 189 tests\zoom.spec.cjs:20:3 › reflow collection/ships-bell.html zoom200-equiv-640 (234ms)
+  ok 185 tests\axe.spec.cjs:8:3 › axe collection/rope-tools.html @1280 (901ms)
+  ok 190 tests\zoom.spec.cjs:20:3 › reflow collection/ships-bell.html reflow-320 (226ms)
+  ok 192 tests\zoom.spec.cjs:20:3 › reflow collection/ships-bell.html text-only-200-at-1280 (355ms)
+  ok 191 tests\axe.spec.cjs:8:3 › axe collection/rope-tools.html @375 (746ms)
+  ok 193 tests\zoom.spec.cjs:20:3 › reflow collection/ships-bell.html text-only-200-at-320 (704ms)
+  ok 195 tests\zoom.spec.cjs:20:3 › reflow collection/ships-bell.html text-spacing-1.4.12-at-375 (184ms)
+  ok 196 tests\zoom.spec.cjs:20:3 › reflow collection/ships-bell.html text-spacing-1.4.12-at-1280 (161ms)
+  ok 194 tests\axe.spec.cjs:8:3 › axe collection/ships-bell.html @1280 (831ms)
+  ok 197 tests\zoom.spec.cjs:20:3 › reflow collection/tide-ledger.html zoom200-equiv-640 (189ms)
+  ok 199 tests\zoom.spec.cjs:20:3 › reflow collection/tide-ledger.html reflow-320 (153ms)
+  ok 200 tests\zoom.spec.cjs:20:3 › reflow collection/tide-ledger.html text-only-200-at-1280 (184ms)
+  ok 201 tests\zoom.spec.cjs:20:3 › reflow collection/tide-ledger.html text-only-200-at-320 (177ms)
+  ok 198 tests\axe.spec.cjs:8:3 › axe collection/ships-bell.html @375 (697ms)
+  ok 202 tests\zoom.spec.cjs:20:3 › reflow collection/tide-ledger.html text-spacing-1.4.12-at-375 (188ms)
+  ok 204 tests\zoom.spec.cjs:20:3 › reflow collection/tide-ledger.html text-spacing-1.4.12-at-1280 (166ms)
+  ok 205 tests\zoom.spec.cjs:20:3 › reflow contact.html zoom200-equiv-640 (303ms)
+  ok 203 tests\axe.spec.cjs:8:3 › axe collection/tide-ledger.html @1280 (831ms)
+  ok 206 tests\zoom.spec.cjs:20:3 › reflow contact.html reflow-320 (252ms)
+  ok 208 tests\zoom.spec.cjs:20:3 › reflow contact.html text-only-200-at-1280 (338ms)
+  ok 209 tests\zoom.spec.cjs:20:3 › reflow contact.html text-only-200-at-320 (311ms)
+  ok 207 tests\axe.spec.cjs:8:3 › axe collection/tide-ledger.html @375 (771ms)
+  ok 210 tests\zoom.spec.cjs:20:3 › reflow contact.html text-spacing-1.4.12-at-375 (184ms)
+  ok 212 tests\zoom.spec.cjs:20:3 › reflow contact.html text-spacing-1.4.12-at-1280 (190ms)
+  ok 213 tests\zoom.spec.cjs:20:3 › reflow events.html zoom200-equiv-640 (262ms)
+  ok 211 tests\axe.spec.cjs:8:3 › axe contact.html @1280 (765ms)
+  ok 214 tests\zoom.spec.cjs:20:3 › reflow events.html reflow-320 (256ms)
+  ok 216 tests\zoom.spec.cjs:20:3 › reflow events.html text-only-200-at-1280 (366ms)
+  ok 215 tests\axe.spec.cjs:8:3 › axe contact.html @375 (711ms)
+  ok 217 tests\zoom.spec.cjs:20:3 › reflow events.html text-only-200-at-320 (384ms)
+  ok 219 tests\zoom.spec.cjs:20:3 › reflow events.html text-spacing-1.4.12-at-375 (160ms)
+  ok 220 tests\zoom.spec.cjs:20:3 › reflow events.html text-spacing-1.4.12-at-1280 (190ms)
+  ok 221 tests\zoom.spec.cjs:20:3 › reflow index.html zoom200-equiv-640 (231ms)
+  ok 218 tests\axe.spec.cjs:8:3 › axe events.html @1280 (725ms)
+  ok 222 tests\zoom.spec.cjs:20:3 › reflow index.html reflow-320 (225ms)
+  ok 224 tests\zoom.spec.cjs:20:3 › reflow index.html text-only-200-at-1280 (310ms)
+  ok 223 tests\axe.spec.cjs:8:3 › axe events.html @375 (710ms)
+  ok 225 tests\zoom.spec.cjs:20:3 › reflow index.html text-only-200-at-320 (296ms)
+  ok 227 tests\zoom.spec.cjs:20:3 › reflow index.html text-spacing-1.4.12-at-375 (168ms)
+  ok 228 tests\zoom.spec.cjs:20:3 › reflow index.html text-spacing-1.4.12-at-1280 (169ms)
+  ok 229 tests\zoom.spec.cjs:20:3 › reflow visit.html zoom200-equiv-640 (221ms)
+  ok 226 tests\axe.spec.cjs:8:3 › axe index.html @1280 (644ms)
+  ok 230 tests\zoom.spec.cjs:20:3 › reflow visit.html reflow-320 (250ms)
+  ok 232 tests\zoom.spec.cjs:20:3 › reflow visit.html text-only-200-at-1280 (387ms)
+  ok 231 tests\axe.spec.cjs:8:3 › axe index.html @375 (811ms)
+  ok 233 tests\zoom.spec.cjs:20:3 › reflow visit.html text-only-200-at-320 (428ms)
+  ok 235 tests\zoom.spec.cjs:20:3 › reflow visit.html text-spacing-1.4.12-at-375 (189ms)
+  ok 236 tests\zoom.spec.cjs:20:3 › reflow visit.html text-spacing-1.4.12-at-1280 (193ms)
+  ok 234 tests\axe.spec.cjs:8:3 › axe visit.html @1280 (696ms)
+  ok 237 tests\zoom.spec.cjs:20:3 › reflow volunteer.html zoom200-equiv-640 (217ms)
+  ok 239 tests\zoom.spec.cjs:20:3 › reflow volunteer.html reflow-320 (226ms)
+  ok 238 tests\axe.spec.cjs:8:3 › axe visit.html @375 (658ms)
+  ok 240 tests\zoom.spec.cjs:20:3 › reflow volunteer.html text-only-200-at-1280 (297ms)
+  ok 242 tests\zoom.spec.cjs:20:3 › reflow volunteer.html text-only-200-at-320 (330ms)
+  ok 243 tests\zoom.spec.cjs:20:3 › reflow volunteer.html text-spacing-1.4.12-at-375 (184ms)
+  ok 244 tests\zoom.spec.cjs:20:3 › reflow volunteer.html text-spacing-1.4.12-at-1280 (191ms)
+  ok 241 tests\axe.spec.cjs:8:3 › axe volunteer.html @1280 (814ms)
+  ok 245 tests\axe.spec.cjs:8:3 › axe volunteer.html @375 (628ms)
+
+  245 passed (52.8s)
+
+> harbour-town-museum-a11y-demo@1.0.0 test:pa11y
+> node scripts/run-pa11y.mjs
+
+(node:351660) [DEP0066] DeprecationWarning: OutgoingMessage.prototype._headers is deprecated
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ok   index.html @1280: 0 errors, 0 warnings, 0 notices
+ok   index.html @375: 0 errors, 0 warnings, 0 notices
+ok   visit.html @1280: 0 errors, 0 warnings, 0 notices
+ok   visit.html @375: 0 errors, 0 warnings, 0 notices
+ok   events.html @1280: 0 errors, 0 warnings, 0 notices
+ok   events.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/ships-bell.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/ships-bell.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/net-float.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/net-float.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/harbour-photo.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/harbour-photo.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/lantern.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/lantern.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/fisher-jumper.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/fisher-jumper.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/tide-ledger.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/tide-ledger.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/ferry-ticket.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/ferry-ticket.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/lifeboat-poster.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/lifeboat-poster.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/brass-compass.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/brass-compass.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/millstone.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/millstone.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/painted-tile.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/painted-tile.html @375: 0 errors, 0 warnings, 0 notices
+ok   collection/rope-tools.html @1280: 0 errors, 0 warnings, 0 notices
+ok   collection/rope-tools.html @375: 0 errors, 0 warnings, 0 notices
+ok   volunteer.html @1280: 0 errors, 0 warnings, 0 notices
+ok   volunteer.html @375: 0 errors, 0 warnings, 0 notices
+ok   contact.html @1280: 0 errors, 0 warnings, 0 notices
+ok   contact.html @375: 0 errors, 0 warnings, 0 notices
+ok   accessibility-statement.html @1280: 0 errors, 0 warnings, 0 notices
+ok   accessibility-statement.html @375: 0 errors, 0 warnings, 0 notices
+ok   accessibility-report.html @1280: 0 errors, 0 warnings, 0 notices
+ok   accessibility-report.html @375: 0 errors, 0 warnings, 0 notices
+pa11y total errors: 0
+
+> harbour-town-museum-a11y-demo@1.0.0 test:lighthouse
+> node scripts/run-lighthouse.mjs
+
+(node:347264) [DEP0066] DeprecationWarning: OutgoingMessage.prototype._headers is deprecated
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ok   index.html: accessibility 100
+ok   visit.html: accessibility 100
+ok   events.html: accessibility 100
+ok   collection.html: accessibility 100
+ok   collection/ships-bell.html: accessibility 100
+ok   collection/net-float.html: accessibility 100
+ok   collection/harbour-photo.html: accessibility 100
+ok   collection/lantern.html: accessibility 100
+ok   collection/fisher-jumper.html: accessibility 100
+ok   collection/tide-ledger.html: accessibility 100
+ok   collection/ferry-ticket.html: accessibility 100
+ok   collection/lifeboat-poster.html: accessibility 100
+ok   collection/brass-compass.html: accessibility 100
+ok   collection/millstone.html: accessibility 100
+ok   collection/painted-tile.html: accessibility 100
+ok   collection/rope-tools.html: accessibility 100
+ok   volunteer.html: accessibility 100
+ok   contact.html: accessibility 100
+ok   accessibility-statement.html: accessibility 100
+ok   accessibility-report.html: accessibility 100
+lighthouse pages below 100 or with failed audits: 0
+
+> harbour-town-museum-a11y-demo@1.0.0 report
+> node scripts/make-report.mjs
+
+wrote ACCESSIBILITY-REPORT.md
+
+> harbour-town-museum-a11y-demo@1.0.0 build
+> node scripts/build.mjs
+
+built 20 pages

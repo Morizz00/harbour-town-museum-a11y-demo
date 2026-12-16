@@ -1,0 +1,23 @@
+(node:319772) [DEP0066] DeprecationWarning: OutgoingMessage.prototype._headers is deprecated
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ok   index.html: accessibility 100
+ok   visit.html: accessibility 100
+ok   events.html: accessibility 100
+ok   collection.html: accessibility 100
+ok   collection/ships-bell.html: accessibility 100
+ok   collection/net-float.html: accessibility 100
+ok   collection/harbour-photo.html: accessibility 100
+ok   collection/lantern.html: accessibility 100
+ok   collection/fisher-jumper.html: accessibility 100
+ok   collection/tide-ledger.html: accessibility 100
+ok   collection/ferry-ticket.html: accessibility 100
+ok   collection/lifeboat-poster.html: accessibility 100
+ok   collection/brass-compass.html: accessibility 100
+ok   collection/millstone.html: accessibility 100
+ok   collection/painted-tile.html: accessibility 100
+ok   collection/rope-tools.html: accessibility 100
+ok   volunteer.html: accessibility 100
+ok   contact.html: accessibility 100
+ok   accessibility-statement.html: accessibility 100
+ok   accessibility-report.html: accessibility 100
+lighthouse pages below 100 or with failed audits: 0

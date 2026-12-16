@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer – Harbour Town Museum</title>
+<meta name="description" content="Volunteer at the fictional Harbour Town Museum, a demonstration site.">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Harbour Town Museum</a></p>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="visit.html">Visit</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="volunteer.html" aria-current="page">Volunteer</a></li>
+        <li><a href="accessibility-statement.html">Accessibility</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<h1>Volunteer with us</h1>
+
+<p>Volunteers welcome visitors, help with events and care for the collection. No experience is needed. We will talk through any adjustments you need.</p>
+
+<form id="volunteer" class="demo-form" novalidate data-demo-form aria-labelledby="volunteer-title">
+  <h2 id="volunteer-title">Volunteer sign-up</h2>
+  <p>All fields are required unless they say “optional”. This is a demonstration: when you send the form, nothing is sent to anyone.</p>
+  <div class="live" aria-live="assertive" aria-atomic="true"><div class="error-summary" data-summary hidden tabindex="-1"></div></div>
+  <div class="live" role="status" data-success-region></div>
+  
+
+
+<div class="field" data-field>
+  <label for="name">Full name</label>
+  
+  <p class="error" id="name-error" hidden></p>
+  <input id="name" name="name" type="text" autocomplete="name" data-required >
+</div>
+
+<div class="field" data-field>
+  <label for="email">Email address</label>
+  <p class="hint" id="email-hint">For example, name@example.com</p>
+  <p class="error" id="email-error" hidden></p>
+  <input id="email" name="email" type="email" autocomplete="email" data-required >
+</div>
+
+<div class="field" data-field>
+  <label for="phone">Phone number <span class="opt">(optional)</span></label>
+  <p class="hint" id="phone-hint">Only if you would like us to call you.</p>
+  <p class="error" id="phone-error" hidden></p>
+  <input id="phone" name="phone" type="tel" autocomplete="tel" >
+</div>
+<fieldset class="field" data-field data-group="interests" aria-describedby="interests-error">
+  <legend>Which roles interest you?</legend>
+  <p class="hint">Choose at least one.</p>
+  <p class="error" id="interests-error" hidden></p>
+  <div class="check"><input type="checkbox" id="r-welcome" name="interests" value="Welcome desk"><label for="r-welcome">Welcome desk</label></div>
+  <div class="check"><input type="checkbox" id="r-events" name="interests" value="Events"><label for="r-events">Events</label></div>
+  <div class="check"><input type="checkbox" id="r-collection" name="interests" value="Collection care"><label for="r-collection">Collection care</label></div>
+</fieldset>
+
+<div class="field" data-field>
+  <label for="days">When could you help?</label>
+  
+  <p class="error" id="days-error" hidden></p>
+  <select id="days" name="days" data-required>
+    <option value="">Choose one</option>
+    <option value="Weekdays">Weekdays</option>
+    <option value="Weekends">Weekends</option>
+    <option value="Either">Either</option>
+  </select>
+</div>
+
+<div class="field" data-field>
+  <label for="about">Anything you would like us to know <span class="opt">(optional)</span></label>
+  <p class="hint" id="about-hint">This could include access needs or the best way to contact you.</p>
+  <p class="error" id="about-error" hidden></p>
+  <textarea id="about" name="about" rows="4"></textarea>
+</div>
+  <p class="prefill-note" data-prefill-note hidden>We filled in your name and email from earlier on this visit so you do not have to type them again. You can change them.</p>
+  <button type="submit" class="btn">Sign up</button>
+</form>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Harbour Town Museum is a made-up museum. It is a demonstration site for accessible web design. The people, objects, events and address on it are invented.</p>
+    <ul class="footer-links">
+      <li><a href="accessibility-statement.html">Accessibility statement</a></li>
+      <li><a href="accessibility-report.html">Accessibility testing report</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

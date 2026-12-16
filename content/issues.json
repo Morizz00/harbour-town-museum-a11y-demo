@@ -1,0 +1,37 @@
+[
+ {
+  "id": 1,
+  "found": "Zoom and reflow check (Playwright, 320 px and text-spacing runs)",
+  "where": "All 12 collection item pages",
+  "issue": "The item picture was wider than the screen at 320 px width, so the page scrolled sideways (breaks 1.4.10 Reflow). A more specific CSS rule set a fixed maximum width and overrode the general rule that keeps images inside the page.",
+  "fix": "Changed the rule to max-width: min(100%, 28rem). Re-ran the zoom suite: no sideways scroll on any page."
+ },
+ {
+  "id": 2,
+  "found": "Zoom and reflow check (Playwright, text enlarged to 200% at 320 px)",
+  "where": "Visit page, opening-times table",
+  "issue": "With text enlarged to 200% on a 320 px screen the table was 394 px wide, so the page scrolled sideways.",
+  "fix": "Reduced table cell padding and allowed long words to wrap inside cells (overflow-wrap: anywhere). Re-ran: the table now fits."
+ },
+ {
+  "id": 3,
+  "found": "pa11y (it bundles axe-core 4.11)",
+  "where": "Events page, booking enquiry section",
+  "issue": "The section pointed at a heading id that did not exist (aria-labelledby=\"enq-title\"). pa11y reported aria-prohibited-attr and aria-valid-attr-value. Our own axe-core 4.14.1 run did not flag it, which is why we run more than one tool.",
+  "fix": "Removed the unneeded attribute. The form inside already has its own accessible name. Re-ran pa11y: 0 errors."
+ },
+ {
+  "id": 4,
+  "found": "Our own keyboard test",
+  "where": "The test script, not the site",
+  "issue": "The first version of the focus-contrast check measured the focus outline against the control’s own fill (for example the navy Search button, or the skip link) and so reported 1.11:1 and 1.31:1. The outline is drawn 2 px outside the control, so that was the wrong comparison. This was a false alarm in our test, not a site defect.",
+  "fix": "Changed the script to sample the colour actually behind the outline. The measured contrast is now real (the lowest value is listed in the keyboard section). We list this so you can see the test was corrected, not that a failure was hidden."
+ },
+ {
+  "id": 5,
+  "found": "axe-core, pa11y, Lighthouse and the target-size script, once the report was published as a page",
+  "where": "Accessibility testing report page",
+  "issue": "The TODO list in the report was written as Markdown task-list checkboxes. They became three unlabelled, 13 × 13 px checkbox inputs. axe-core reported a critical “label” violation, pa11y reported 9 errors per width, Lighthouse scored the page 95, and the target-size test failed. Earlier runs had passed only because the page was still a placeholder.",
+  "fix": "Replaced the checkboxes with a plain bulleted list that starts with “TODO (not done)”. Re-ran the full suite."
+ }
+]

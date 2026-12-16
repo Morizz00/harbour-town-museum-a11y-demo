@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility testing report – Harbour Town Museum</title>
+<meta name="description" content="Accessibility testing report at the fictional Harbour Town Museum, a demonstration site.">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Harbour Town Museum</a></p>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="visit.html">Visit</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="accessibility-statement.html">Accessibility</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<h1>Accessibility testing report</h1>
+<div class="report"><p><strong>Date of this test run:</strong> 2026-12-16</p>
+<blockquote>
+<p><strong>This is our own testing. It is not a third-party audit.</strong> Nobody outside our team has examined or certified this site. Automated tools and scripts find only part of the problems that real people meet. We have not yet tested with screen readers or with disabled users (see “Not yet tested by a person”). We therefore do <strong>not</strong> claim that this site is compliant with WCAG 2.2 AA. We built it to that target and ran the checks below.</p>
+</blockquote>
+<h2>Summary</h2>
+<ul>
+<li>20 pages were tested. Harbour Town Museum is a made-up museum, and every item, event and address on it is invented.</li>
+<li>Automated checks (axe-core, pa11y, Lighthouse) report <strong>0 violations / 0 errors</strong> on every page in the final run. axe-core reported no “needs review” items.</li>
+<li>Scripted keyboard tests passed on every page at 1280 px and 375 px, and on the collection search, the filters and all three forms.</li>
+<li>Reflow, enlarged-text and text-spacing checks passed on every page.</li>
+<li>Every colour pair in the stylesheet passed the contrast check (27 pairs and 12 illustrations).</li>
+<li>We found and fixed 4 real defects in the site during testing, and corrected 1 false alarm in our own test script. They are listed below.</li>
+<li>Playwright result counts for the final run: 245 passed, 0 failed, 0 skipped.</li>
+</ul>
+<h2>Tools and versions</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Version</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>axe-core</td>
+<td>4.14.1</td>
+<td>Automated rules, tags wcag2a, wcag2aa, wcag21a, wcag21aa, wcag22aa and best-practice</td>
+</tr>
+<tr>
+<td>@axe-core/playwright</td>
+<td>4.14.1</td>
+<td>Running axe-core in the browser</td>
+</tr>
+<tr>
+<td>Playwright Test</td>
+<td>1.66.0</td>
+<td>Keyboard, structure, target-size, zoom and reflow scripts</td>
+</tr>
+<tr>
+<td>Chromium (Playwright build)</td>
+<td>160.0.8195.19</td>
+<td>The only browser used</td>
+</tr>
+<tr>
+<td>pa11y</td>
+<td>9.1.1</td>
+<td>HTML_CodeSniffer and axe runners, standard WCAG2AA</td>
+</tr>
+<tr>
+<td>Lighthouse</td>
+<td>12.8.2</td>
+<td>Accessibility category</td>
+</tr>
+<tr>
+<td>Node.js</td>
+<td>v22.12.0</td>
+<td>Running the scripts</td>
+</tr>
+<tr>
+<td>contrast script</td>
+<td>scripts/contrast.mjs (ours)</td>
+<td>WCAG relative-luminance contrast ratios</td>
+</tr>
+</tbody></table>
+<p>Only Chromium was used. We have not tested in Firefox, Safari or on real phones.</p>
+<h2>Pages tested and results per page</h2>
+<p>Each page was tested at 1280 px and 375 px wide. “Reached” means how many of the page’s links and controls were reached by pressing Tab (1280 px · 375 px). “Reflow” covers 200% zoom (640 px viewport), 320 px, 200% text size at 1280 px and 320 px, and the WCAG text-spacing overrides.</p>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th>axe 1280</th>
+<th>axe 375</th>
+<th>pa11y errors (1280 / 375)</th>
+<th>Lighthouse accessibility</th>
+<th>Keyboard: reached</th>
+<th>Reflow &amp; spacing</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>index.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>17/17 · 17/17</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>visit.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>13/13 · 13/13</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>events.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>18/18 · 18/18</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>31/31 · 31/31</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/ships-bell.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/net-float.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/harbour-photo.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/lantern.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/fisher-jumper.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/tide-ledger.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/ferry-ticket.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/lifeboat-poster.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/brass-compass.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/millstone.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/painted-tile.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>collection/rope-tools.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>volunteer.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>21/21 · 21/21</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>contact.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>16/16 · 16/16</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>accessibility-statement.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>13/13 · 13/13</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>accessibility-report.html</td>
+<td>pass</td>
+<td>pass</td>
+<td>0 / 0</td>
+<td>100</td>
+<td>12/12 · 12/12</td>
+<td>pass</td>
+</tr>
+</tbody></table>
+<p>Raw tool output is kept in the <code>test-output/</code> folder of the repository.</p>
+<h2>Colour contrast</h2>
+<p>Run with <code>npm run test:contrast</code>. Thresholds: 4.5:1 for text, 3:1 for interface parts and focus outlines. The script also fails if any colour is written outside the <code>:root</code> block, so a pair cannot slip past it. Colours inside the two SVG sketches on the Home and Visit pages (the banner and the map) are not covered by it.</p>
+<table>
+<thead>
+<tr>
+<th>Ratio</th>
+<th>Needed</th>
+<th>Result</th>
+<th>Colour pair and use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>17.12:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--ink #1a1a1a on --bg #fffdf8: Body text on page</td>
+</tr>
+<tr>
+<td>14.76:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--ink #1a1a1a on --panel #f1ece0: Text on cards and form panels</td>
+</tr>
+<tr>
+<td>17.4:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--ink #1a1a1a on --btn-2-bg #ffffff: Text typed into inputs</td>
+</tr>
+<tr>
+<td>8.72:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--muted #4a4a4a on --bg #fffdf8: Hints and captions on page</td>
+</tr>
+<tr>
+<td>7.52:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--muted #4a4a4a on --panel #f1ece0: Hints, captions and “(optional)” on panels</td>
+</tr>
+<tr>
+<td>8.64:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--link #0b4a8f on --bg #fffdf8: Links on page</td>
+</tr>
+<tr>
+<td>7.45:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--link #0b4a8f on --panel #f1ece0: Links on cards</td>
+</tr>
+<tr>
+<td>9.74:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--link-visited #5b2a86 on --bg #fffdf8: Visited links on page</td>
+</tr>
+<tr>
+<td>8.4:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--link-visited #5b2a86 on --panel #f1ece0: Visited links on cards</td>
+</tr>
+<tr>
+<td>11.76:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--on-navy #ffffff on --navy #123a5c: Header, footer, skip link and primary button text</td>
+</tr>
+<tr>
+<td>11.76:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--navy #123a5c on --btn-2-bg #ffffff: Secondary button text</td>
+</tr>
+<tr>
+<td>7.63:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--error #a4161a on --bg #fffdf8: Error text on page</td>
+</tr>
+<tr>
+<td>6.58:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--error #a4161a on --panel #f1ece0: Error text inside forms</td>
+</tr>
+<tr>
+<td>6.79:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--error #a4161a on --error-bg #fdecec: Error summary text</td>
+</tr>
+<tr>
+<td>7:1</td>
+<td>4.5:1</td>
+<td>pass</td>
+<td>--success #1b5e20 on --success-bg #e8f5e9: Success message text</td>
+</tr>
+<tr>
+<td>5.24:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--border #6b6b6b on --bg #fffdf8: Image and table borders on page (non-text UI)</td>
+</tr>
+<tr>
+<td>4.52:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--border #6b6b6b on --panel #f1ece0: Input and select borders on panels (non-text UI)</td>
+</tr>
+<tr>
+<td>5.33:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--border #6b6b6b on --btn-2-bg #ffffff: Input border against the white input fill (non-text UI)</td>
+</tr>
+<tr>
+<td>6.58:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--error #a4161a on --panel #f1ece0: Invalid field border on panels (non-text UI)</td>
+</tr>
+<tr>
+<td>6.79:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--error #a4161a on --error-bg #fdecec: Error summary border (non-text UI)</td>
+</tr>
+<tr>
+<td>7:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--success #1b5e20 on --success-bg #e8f5e9: Success border (non-text UI)</td>
+</tr>
+<tr>
+<td>10.43:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--focus #0033a0 on --bg #fffdf8: Focus outline on page</td>
+</tr>
+<tr>
+<td>8.99:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--focus #0033a0 on --panel #f1ece0: Focus outline on panels and cards</td>
+</tr>
+<tr>
+<td>10.6:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--focus #0033a0 on --btn-2-bg #ffffff: Focus outline against white</td>
+</tr>
+<tr>
+<td>8.81:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--focus-on-dark #ffdd57 on --navy #123a5c: Focus outline in header, footer and skip link</td>
+</tr>
+<tr>
+<td>11.57:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--navy #123a5c on --bg #fffdf8: Primary button edge against page (non-text UI)</td>
+</tr>
+<tr>
+<td>9.98:1</td>
+<td>3:1</td>
+<td>pass</td>
+<td>--navy #123a5c on --panel #f1ece0: Primary button edge against panel (non-text UI)</td>
+</tr>
+</tbody></table>
+<p>Collection illustrations (main shape against its background, needed 3:1): ships-bell 5.87, net-float 5.15, harbour-photo 7.29, lantern 5.6, fisher-jumper 10.32, tide-ledger 8.55, ferry-ticket 6.73, lifeboat-poster 5.99, brass-compass 5.94, millstone 7.88, painted-tile 8.02, rope-tools 8.15.</p>
+<h2>Keyboard test: what it does</h2>
+<p>For every page the script presses Tab through the whole page. At each stop it checks that: the focus outline is at least 2 px wide and at least 3:1 against what is behind it; the control is on screen; nothing else covers it (2.4.11); and it ends by returning to the browser or looping, so there is no trap. It also checks that every visible link and control on the page was reached. Then it tests, with the keyboard only: keyword search, the type, place and year filters, clearing, the no-results message, opening an item, and all three forms (empty submit shows the error summary and inline errors, the summary link moves focus to the field, valid fill and submit). It also checks that name and email entered in one form are filled in on another form in the same visit (3.3.7).</p>
+<p>Other scripted checks on every page: one h1, headings in order, header, nav, main and footer landmarks, skip link, language set, unique page titles, alt attribute on every image, no media that plays automatically, no vague link text, no control smaller than 24 × 24 CSS px except links inside a line of text (2.5.8), no drag-only controls (2.5.7).</p>
+<h2>Zoom and reflow: how it was tested, and the limits</h2>
+<p>Playwright cannot press the browser’s zoom keys. We therefore emulated: a 640 px wide viewport (equal to a 1280 px window at 200% zoom), a 320 px wide viewport (equal to 400% zoom), the root text size set to 200%, and the WCAG 1.4.12 text-spacing values. Each run checks for sideways scrolling, elements sticking out past the screen and clipped text. Screenshots are in <code>test-output/screenshots/</code>. These are emulations. A person should also try real browser zoom.</p>
+<h2>Issues found and how they were fixed</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Found by</th>
+<th>Where</th>
+<th>Issue</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Zoom and reflow check (Playwright, 320 px and text-spacing runs)</td>
+<td>All 12 collection item pages</td>
+<td>The item picture was wider than the screen at 320 px width, so the page scrolled sideways (breaks 1.4.10 Reflow). A more specific CSS rule set a fixed maximum width and overrode the general rule that keeps images inside the page.</td>
+<td>Changed the rule to max-width: min(100%, 28rem). Re-ran the zoom suite: no sideways scroll on any page.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Zoom and reflow check (Playwright, text enlarged to 200% at 320 px)</td>
+<td>Visit page, opening-times table</td>
+<td>With text enlarged to 200% on a 320 px screen the table was 394 px wide, so the page scrolled sideways.</td>
+<td>Reduced table cell padding and allowed long words to wrap inside cells (overflow-wrap: anywhere). Re-ran: the table now fits.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>pa11y (it bundles axe-core 4.11)</td>
+<td>Events page, booking enquiry section</td>
+<td>The section pointed at a heading id that did not exist (aria-labelledby=&quot;enq-title&quot;). pa11y reported aria-prohibited-attr and aria-valid-attr-value. Our own axe-core 4.14.1 run did not flag it, which is why we run more than one tool.</td>
+<td>Removed the unneeded attribute. The form inside already has its own accessible name. Re-ran pa11y: 0 errors.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Our own keyboard test</td>
+<td>The test script, not the site</td>
+<td>The first version of the focus-contrast check measured the focus outline against the control’s own fill (for example the navy Search button, or the skip link) and so reported 1.11:1 and 1.31:1. The outline is drawn 2 px outside the control, so that was the wrong comparison. This was a false alarm in our test, not a site defect.</td>
+<td>Changed the script to sample the colour actually behind the outline. The measured contrast is now real (the lowest value is listed in the keyboard section). We list this so you can see the test was corrected, not that a failure was hidden.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>axe-core, pa11y, Lighthouse and the target-size script, once the report was published as a page</td>
+<td>Accessibility testing report page</td>
+<td>The TODO list in the report was written as Markdown task-list checkboxes. They became three unlabelled, 13 × 13 px checkbox inputs. axe-core reported a critical “label” violation, pa11y reported 9 errors per width, Lighthouse scored the page 95, and the target-size test failed. Earlier runs had passed only because the page was still a placeholder.</td>
+<td>Replaced the checkboxes with a plain bulleted list that starts with “TODO (not done)”. Re-ran the full suite.</td>
+</tr>
+</tbody></table>
+<h2>How to re-run everything</h2>
+<pre><code>npm install
+npx playwright install chromium
+npm run verify
+</code></pre>
+<p>Or one at a time: <code>npm run build</code>, <code>npm run test:contrast</code>, <code>npm run test:pw</code> (axe, structure, keyboard, zoom), <code>npm run test:pa11y</code>, <code>npm run test:lighthouse</code>.</p>
+<h2>Not yet tested by a person</h2>
+<p>Nobody has done these checks. They are <strong>TODO for a human</strong> and must not be described as done.</p>
+<ul>
+<li><strong>TODO (not done):</strong> NVDA on Windows: test every page, the collection search and filters, and the three forms, including how the error summary and live messages are read out.</li>
+<li><strong>TODO (not done):</strong> VoiceOver on iPhone (Safari): test the same, including touch targets and the 375 px layout.</li>
+<li><strong>TODO (not done):</strong> A check by a disabled user (for example someone who uses a screen reader, magnification, voice control or switch access every day), with a short written note of what they found.</li>
+</ul>
+<p>Also not done: testing in Firefox and Safari, testing with real browser zoom, voice-control testing, and a review of the plain-language quality of the content.</p>
+<h2>What this report does not say</h2>
+<p>It does not say the site is “compliant”, “conformant” or “audited”. It says what we ran and what those tools reported.</p>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Harbour Town Museum is a made-up museum. It is a demonstration site for accessible web design. The people, objects, events and address on it are invented.</p>
+    <ul class="footer-links">
+      <li><a href="accessibility-statement.html">Accessibility statement</a></li>
+      <li><a href="accessibility-report.html">Accessibility testing report</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

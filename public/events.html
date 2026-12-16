@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events – Harbour Town Museum</title>
+<meta name="description" content="Events at the fictional Harbour Town Museum, a demonstration site.">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html">Harbour Town Museum</a></p>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="visit.html">Visit</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="accessibility-statement.html">Accessibility</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<h1>Events</h1>
+
+<section aria-labelledby="h-list"><h2 id="h-list">Upcoming events</h2>
+<ul class="cards">
+<li class="card"><h3>Tide and Time: family trail</h3><p><strong>Saturday 16 January 2027</strong>, 10:30 to 12:30</p><p>Follow a trail through the galleries with simple activity sheets. Suitable for ages 5 and up. Large-print sheets and a quiet-start option are available.</p></li>
+<li class="card"><h3>Talk: the last paddle steamer</h3><p><strong>Thursday 4 February 2027</strong>, 18:00 to 19:00</p><p>A talk with slides and a short Q and A. The room has step-free access, a hearing loop and seating with and without arms.</p></li>
+<li class="card"><h3>Knit and natter: reading the patterns</h3><p><strong>Saturday 20 February 2027</strong>, 14:00 to 16:00</p><p>Look at the fishermen’s jumpers up close, then try a simple pattern. Wool and needles provided.</p></li>
+<li class="card"><h3>Sensory-friendly morning</h3><p><strong>Sunday 7 March 2027</strong>, 09:00 to 10:30</p><p>The museum opens early with lower lighting and no audio. Fewer visitors, a calm space and ear defenders to borrow.</p></li>
+</ul></section>
+<section>
+
+<form id="enquiry" class="demo-form" novalidate data-demo-form aria-labelledby="enquiry-title">
+  <h2 id="enquiry-title">Booking enquiry</h2>
+  <p>All fields are required unless they say “optional”. This is a demonstration: when you send the form, nothing is sent to anyone.</p>
+  <div class="live" aria-live="assertive" aria-atomic="true"><div class="error-summary" data-summary hidden tabindex="-1"></div></div>
+  <div class="live" role="status" data-success-region></div>
+  
+
+<div class="field" data-field>
+  <label for="event">Which event?</label>
+  
+  <p class="error" id="event-error" hidden></p>
+  <select id="event" name="event" data-required>
+    <option value="">Choose one</option>
+    <option value="Tide and Time: family trail, Saturday 16 January 2027">Tide and Time: family trail, Saturday 16 January 2027</option>
+    <option value="Talk: the last paddle steamer, Thursday 4 February 2027">Talk: the last paddle steamer, Thursday 4 February 2027</option>
+    <option value="Knit and natter: reading the patterns, Saturday 20 February 2027">Knit and natter: reading the patterns, Saturday 20 February 2027</option>
+    <option value="Sensory-friendly morning, Sunday 7 March 2027">Sensory-friendly morning, Sunday 7 March 2027</option>
+  </select>
+</div>
+
+
+<div class="field" data-field>
+  <label for="name">Full name</label>
+  
+  <p class="error" id="name-error" hidden></p>
+  <input id="name" name="name" type="text" autocomplete="name" data-required >
+</div>
+
+<div class="field" data-field>
+  <label for="email">Email address</label>
+  <p class="hint" id="email-hint">For example, name@example.com</p>
+  <p class="error" id="email-error" hidden></p>
+  <input id="email" name="email" type="email" autocomplete="email" data-required >
+</div>
+
+<div class="field" data-field>
+  <label for="tickets">Number of places</label>
+  <p class="hint" id="tickets-hint">Choose a number from 1 to 8.</p>
+  <p class="error" id="tickets-error" hidden></p>
+  <input id="tickets" name="tickets" type="number" data-required min="1" max="8" inputmode="numeric">
+</div>
+
+<div class="field" data-field>
+  <label for="access">Access needs or questions <span class="opt">(optional)</span></label>
+  <p class="hint" id="access-hint">For example, step-free seating, large print or a quiet space.</p>
+  <p class="error" id="access-error" hidden></p>
+  <textarea id="access" name="access" rows="4"></textarea>
+</div>
+  <p class="prefill-note" data-prefill-note hidden>We filled in your name and email from earlier on this visit so you do not have to type them again. You can change them.</p>
+  <button type="submit" class="btn">Send enquiry</button>
+</form>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Harbour Town Museum is a made-up museum. It is a demonstration site for accessible web design. The people, objects, events and address on it are invented.</p>
+    <ul class="footer-links">
+      <li><a href="accessibility-statement.html">Accessibility statement</a></li>
+      <li><a href="accessibility-report.html">Accessibility testing report</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

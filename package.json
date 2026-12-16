@@ -1,0 +1,30 @@
+{
+  "name": "harbour-town-museum-a11y-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test:contrast": "node scripts/contrast.mjs",
+    "test:pw": "playwright test",
+    "test:pa11y": "node scripts/run-pa11y.mjs",
+    "test:lighthouse": "node scripts/run-lighthouse.mjs",
+    "report": "node scripts/make-report.mjs",
+    "verify": "npm run build && npm run test:contrast && npm run test:pw && npm run test:pa11y && npm run test:lighthouse && npm run report && npm run build",
+    "start": "http-server public -p 4173 -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Fictional museum demo site built and tested to WCAG 2.2 AA (own testing, not an audit).",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "axe-core": "^4.14.1",
+    "chrome-launcher": "^1.2.3",
+    "http-server": "^14.1.1",
+    "lighthouse": "^12.8.2",
+    "marked": "^18.4.2",
+    "pa11y": "^9.1.1"
+  },
+  "private": true,
+  "type": "module"
+}
